@@ -4,7 +4,7 @@ cask "nowbar" do
 
   url "https://github.com/khabibkhanov/nowbar/releases/download/v#{version}/NowBar.dmg"
   name "NowBar"
-  desc "Dynamic Island for the Mac notch that shows what's playing"
+  desc "Dynamic Island around the notch that shows what's playing"
   homepage "https://nowbar.renth.uz/"
 
   livecheck do
@@ -13,7 +13,7 @@ cask "nowbar" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "NowBar.app"
 
