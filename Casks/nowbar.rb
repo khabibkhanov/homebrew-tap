@@ -1,6 +1,6 @@
 cask "nowbar" do
-  version "1.6.0"
-  sha256 "085e6bba2edbf038f57175130bf8ff9d30de504f3b9facf5f8cd8a282977cabb"
+  version "1.7.0"
+  sha256 "179d4dd1a732036e55431dc259be178ea8c3bfdfd4351e28011b39ba71f88915"
 
   url "https://github.com/khabibkhanov/nowbar/releases/download/v#{version}/NowBar.dmg"
   name "NowBar"
